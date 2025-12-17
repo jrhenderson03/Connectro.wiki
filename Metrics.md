@@ -2,7 +2,7 @@
 
 [HEART FRAMEWORK](https://docs.google.com/presentation/d/1IO8DcUtkG0RPtBLweezsQwR5sQaCCHiP0q57RFTrAZ8/edit?usp=sharing)
 
-<img width="885" height="661" alt="image" src="https://github.com/user-attachments/assets/6ebffa81-9272-47a2-964f-0c4e1754572f" />
+<img width="827" height="686" alt="image" src="https://github.com/user-attachments/assets/356b6caa-cf97-4a89-bfc9-72ed0c9ee2eb" />
 
 ## Metrics - Heart Framework Implementation
 
