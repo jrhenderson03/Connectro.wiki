@@ -6,11 +6,11 @@ Goes over the Cloud Functions stored in Firebase used in Connectro for managing 
 
 ## Document Request Function
 
-` ## Request Format
+## Request Format
 
-* ### Headers 
+` * // Headers 
     * No headers are required. 
-* ### Parameters 
+* // Parameters 
     * The function takes in a single JSON object made out of 3 JSON objects corresponding to "tasks" (entries of what the client is paying for, like 3 roof repair payments etc), client information, and information about the company. Here is an example query.
     * There can be any $n$ many items per description 
     
@@ -37,10 +37,10 @@ Goes over the Cloud Functions stored in Firebase used in Connectro for managing 
       }
       
     *  As of the time this is being written, 12/3/25, the function is not in its final stage of development and is subject to more changes 
-## Response Format:
-* ## Body 
+// Response Format:
+* // Body 
 * The method gives a raw text response, simply a link to the translated document if it was created successfully, nothing else is contained there and it requires no processing 
 * If any error occurs during the creation process it just reports an error to the user 
-## Authentication:
-* No authentication is  required for this cloud function. `
+// Authentication:
+* No authentication is  required for this cloud function.
 
