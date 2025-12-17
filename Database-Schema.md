@@ -43,7 +43,7 @@ Fields:
 - ```unit_quantity```: List <Double>
 - ```payment_instructions```: String
 
-## Estimate
+### Estimate
 
 Fields:
 - ```company_name```: String
@@ -62,7 +62,25 @@ Fields:
 - ```unit_quantity```: List <Double>
 - ```payment_instructions```: String
 
-## User Generated Document
+### User Generated Document
 
 Fields:
 - ```document_name```: String
+
+## Relationships
+
+### User Generated Document to invoice and estimate
+
+- One-to-Many
+- passes along document name to the type of document being translated
+
+### User to Company Info
+- One-to-One
+
+## JSON Schema
+``` {
+  "tasks": ,
+  "companyInfo": ,
+  "clientInfo": ,
+  "documentType": "Invoice"
+}```
