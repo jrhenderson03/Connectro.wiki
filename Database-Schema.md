@@ -8,5 +8,10 @@ Documenting the Firestore database structure being used in Connectro. Details th
 
 Fields:
 - ```email```: String
-- ```email```: String
-- ```email```: String
+- ```display_name```: String
+- ```photo_url```: Image Path
+- ```uid```: String
+- ```created_time```: DateTime
+- ```phone_number```: String
+- ```birthday```: DateTime
+- ```location```: String
