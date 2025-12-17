@@ -19,14 +19,20 @@
 
 ### Adoption
 
-- 
+- Demographic metric collection
+- Implemented more languages beyond Spanish-To-English and English-To-Spanish
+- Active users and what languages are being used
 
 ### Retention
 
-
+- Keeping track of all documents translated and stored
+- Active user count being actively tracked
+- Keeping track of retention on certain screens / features
 
 ### Task Success
 
+- Users are happy using the app to translate business documents
+- Steady increase in users and languages used
 
 ## Metric Collection Methods
 
