@@ -7,4 +7,4 @@ Documenting the Firestore database structure being used in Connectro. Details th
 ### Users
 
 * Fields:
-- 
+-- a
