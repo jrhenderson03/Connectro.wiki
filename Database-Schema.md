@@ -19,6 +19,50 @@ Fields:
 ### Company Info
 
 Fields:
-- ```email```: String
-- ```email```: String
-- ```email```: String
+- ```company_name```: String
+- ```company_email```: String
+- ```company_phone```: String
+- ```company_address```: String
+
+### Invoice
+
+Fields:
+- ```company_name```: String
+- ```company_email```: String
+- ```company_phone```: String
+- ```company_address```: String
+- ```client_name```: String
+- ```client_email```: String
+- ```client_phone```: String
+- ```client_address```: String
+- ```invoice_number```: Integer
+- ```date```: DateTime
+- ```due_date```: DateTime
+- ```descriptions```: List <String>
+- ```unit_price```: List <Double>
+- ```unit_quantity```: List <Double>
+- ```payment_instructions```: String
+
+## Estimate
+
+Fields:
+- ```company_name```: String
+- ```company_email```: String
+- ```company_phone```: String
+- ```company_address```: String
+- ```client_name```: String
+- ```client_email```: String
+- ```client_phone```: String
+- ```client_address```: String
+- ```invoice_number```: Integer
+- ```date```: DateTime
+- ```due_date```: DateTime
+- ```descriptions```: List <String>
+- ```unit_price```: List <Double>
+- ```unit_quantity```: List <Double>
+- ```payment_instructions```: String
+
+## User Generated Document
+
+Fields:
+- ```document_name```: String
