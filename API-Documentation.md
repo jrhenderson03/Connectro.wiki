@@ -6,7 +6,7 @@ Goes over the Cloud Functions stored in Firebase used in Connectro for managing 
 
 ## Document Request Function
 
-`## Request Format
+` ## Request Format
 
 * ### Headers 
     * No headers are required. 
