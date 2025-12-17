@@ -15,3 +15,10 @@ Fields:
 - ```phone_number```: String
 - ```birthday```: DateTime
 - ```location```: String
+
+### Company Info
+
+Fields:
+- ```email```: String
+- ```email```: String
+- ```email```: String
