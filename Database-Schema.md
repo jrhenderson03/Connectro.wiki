@@ -78,7 +78,8 @@ Fields:
 - One-to-One
 
 ## JSON Schema
-``` {
+``` 
+{
   "tasks": ,
   "companyInfo": ,
   "clientInfo": ,
